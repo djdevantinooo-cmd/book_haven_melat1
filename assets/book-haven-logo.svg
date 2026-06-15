@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" role="img" aria-labelledby="title">
+  <title id="title">Book Haven Bookstore logo</title>
+  <rect width="320" height="120" rx="18" fill="#2f4858"/>
+  <path d="M45 30h54c15 0 25 8 25 21v43c-8-8-17-12-29-12H45z" fill="#f4e9cd"/>
+  <path d="M179 30h-54c-15 0-25 8-25 21v43c8-8 17-12 29-12h50z" fill="#e8c07d"/>
+  <text x="198" y="55" fill="#fffaf0" font-family="Georgia,serif" font-size="24" font-weight="bold" text-anchor="middle">BOOK</text>
+  <text x="198" y="84" fill="#e8c07d" font-family="Georgia,serif" font-size="24" font-weight="bold" text-anchor="middle">HAVEN</text>
+</svg>

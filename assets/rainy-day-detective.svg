@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-labelledby="title">
+  <title id="title">The Rainy Day Detective book cover</title><rect width="240" height="320" fill="#557a95"/>
+  <path d="M20 180Q120 70 220 180H20z" fill="#f4e9cd"/><path d="M120 180v70q0 25 25 25" stroke="#f4e9cd" stroke-width="8" fill="none"/>
+  <g fill="#d8e6ee"><circle cx="45" cy="65" r="5"/><circle cx="90" cy="95" r="5"/><circle cx="150" cy="58" r="5"/><circle cx="195" cy="105" r="5"/></g>
+  <text x="120" y="35" fill="#fff" font-family="Georgia,serif" font-size="20" text-anchor="middle">THE RAINY DAY</text>
+  <text x="120" y="60" fill="#fff" font-family="Georgia,serif" font-size="20" text-anchor="middle">DETECTIVE</text>
+</svg>

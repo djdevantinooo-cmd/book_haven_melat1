@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-labelledby="title">
+  <title id="title">The Paper Garden book cover</title><rect width="240" height="320" fill="#f4e9cd"/>
+  <g fill="#c96f50"><circle cx="75" cy="145" r="28"/><circle cx="165" cy="115" r="30"/><circle cx="150" cy="220" r="33"/></g>
+  <g stroke="#47624f" stroke-width="6"><path d="M75 170v85"/><path d="M165 145v110"/><path d="M150 250v20"/></g>
+  <text x="120" y="45" fill="#2f4858" font-family="Georgia,serif" font-size="25" text-anchor="middle">THE PAPER GARDEN</text>
+</svg>

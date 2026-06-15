@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-labelledby="title">
+  <title id="title">The Tiny Kitchen book cover</title><rect width="240" height="320" fill="#c96f50"/>
+  <circle cx="120" cy="165" r="73" fill="#fffaf0"/><circle cx="120" cy="165" r="48" fill="#e8c07d"/>
+  <path d="M80 75h80M90 62v26M150 62v26" stroke="#fffaf0" stroke-width="8"/>
+  <text x="120" y="40" fill="#fffaf0" font-family="Georgia,serif" font-size="23" text-anchor="middle">THE TINY KITCHEN</text>
+  <text x="120" y="285" fill="#fffaf0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">BIG FLAVOR • SMALL SPACE</text>
+</svg>

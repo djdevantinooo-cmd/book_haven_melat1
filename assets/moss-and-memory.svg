@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-labelledby="title">
+  <title id="title">Moss and Memory book cover</title><rect width="240" height="320" fill="#47624f"/>
+  <path d="M40 250C45 120 120 55 205 40C170 115 155 220 40 250z" fill="#a8c69f"/>
+  <path d="M53 237C92 184 127 135 190 62" stroke="#fffaf0" stroke-width="4" fill="none"/>
+  <text x="120" y="285" fill="#fffaf0" font-family="Georgia,serif" font-size="25" text-anchor="middle">MOSS &amp; MEMORY</text>
+</svg>

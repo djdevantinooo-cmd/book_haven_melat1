@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-labelledby="title">
+  <title id="title">The Stargazer book cover</title><rect width="240" height="320" fill="#273043"/>
+  <circle cx="120" cy="110" r="52" fill="#e8c07d"/><path d="M0 250 Q90 180 240 235V320H0z" fill="#597081"/>
+  <text x="120" y="55" fill="#fffaf0" font-family="Georgia,serif" font-size="24" text-anchor="middle">THE STARGAZER</text>
+  <text x="120" y="290" fill="#fffaf0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">A NOVEL</text>
+</svg>
